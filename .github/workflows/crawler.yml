@@ -27,26 +27,29 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          playwright install --with-deps
-
+          # Playwright 只用于生成报告截图，属于可选功能：
+          # runner 镜像升级（如 ubuntu-latest 迁移到 Ubuntu 26）后，
+          # 旧版 playwright 的 --with-deps 系统依赖安装会失败。
+          # 这里不让它中断主流程：main.py 在没有 Playwright 时会自动跳过截图。
+          if playwright install --with-deps; then
+            echo "✅ Playwright 安装成功，截图功能可用"
+          else
+            echo "⚠️ Playwright 安装失败，将跳过报告截图（不影响数据抓取与推送）"
+          fi
       - name: Verify required files
         run: |
           echo "🔍 检查必需的配置文件..."
-
           if [ ! -f config/config.yaml ]; then
             echo "❌ 错误: config/config.yaml 文件不存在"
             echo "请参考项目文档创建配置文件"
             exit 1
           fi
-
           if [ ! -f config/frequency_words.txt ]; then
             echo "❌ 错误: config/frequency_words.txt 文件不存在"
             echo "请参考项目文档创建频率词配置文件"
             exit 1
           fi
-
           echo "✅ 配置文件检查通过"
-
       - name: Run crawler
         env:
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
