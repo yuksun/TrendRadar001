@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T01:16:53.320659+08:00",
-  "total_titles_processed": 300,
+  "generated_at": "2026-12-19T05:22:52.750286+08:00",
+  "total_titles_processed": 409,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "书记 部长 秘书 市长 县长 区长 镇长 乡长 局长 处长 科长 主任 村支书 村长 校长 院长 检察长 公职 领导 干部 官员 党员 政府 机关 部门 基层 党委 党组 委员会 市委 县委 区委 管委 村委 官方 人大 政协 政务 党政 执法 调查 监督 大厅 党务 政绩 公务 公车 公款 减负 红头文件 腐败 贪污 受贿 出轨 网爆 举报 调查 被查 通报 问责 形式主义 官僚主义 面子工程",
-      "match_count": 6,
+      "match_count": 16,
       "titles": [
         {
           "title": "马上评｜女大学生泼咖啡，这份高校通报为何难以服众",
@@ -15,30 +15,110 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时16分"
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
         },
         {
           "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
           "url": "https://www.cls.cn/detail/2566458",
           "source": "财联社热门",
           "ranks": [
-            4
+            4,
+            3
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
+        },
+        {
+          "title": "据沙特官方媒体：能源部消息人士称，事件造成有限的服务中断，目前服务已恢复。",
+          "url": "https://flash.jin10.com/detail/20261219043437247800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时16分"
+          "time_info": "05时22分"
         },
         {
           "title": "日本政府正式确定新版安保三文件",
           "url": "https://www.douyin.com/hot/2816440",
           "source": "抖音",
           "ranks": [
-            6
+            6,
+            5
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
+        },
+        {
+          "title": "副部级张灼华被开除公职：搞权色交易",
+          "url": "https://www.toutiao.com/trending/7720598491197607433/",
+          "source": "今日头条",
+          "ranks": [
+            21,
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
+        },
+        {
+          "title": "西南交大通报学生向店员泼咖啡：对其严肃批评，学生道歉并获谅解",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34730540",
+          "source": "澎湃新闻",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
+        },
+        {
+          "title": "据沙特官方媒体：能源部消息人士称，火灾是也门胡塞武装发动袭击所致，火势已得到控制。",
+          "url": "https://flash.jin10.com/detail/20261219043253723800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时16分"
+          "time_info": "05时22分"
+        },
+        {
+          "title": "据沙特官方媒体：能源部消息人士称，吉赞一处配电站发生火灾，未报告人员伤亡。",
+          "url": "https://flash.jin10.com/detail/20261219043241664800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
+        },
+        {
+          "title": "“请节哀！”纽约市长用中文慰问梁杰财家人",
+          "url": "https://news.ifeng.com/c/8yy27bAdbuz",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
+        },
+        {
+          "title": "张灼华被开除公职",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E7%81%BC%E5%8D%8E%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%AC%E8%81%8C",
+          "source": "百度热搜",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
         },
         {
           "title": "据半岛电视台：伊拉克政府武装部队发言人表示，伊拉克正接近解决武装派别问题，目前正在进行谈判，以确保所有相关派别遵守协议。",
@@ -52,26 +132,59 @@
           "time_info": "01时16分"
         },
         {
-          "title": "西南交大通报学生向店员泼咖啡：对其严肃批评，学生道歉并获谅解",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34730540",
-          "source": "澎湃新闻",
+          "title": "法国政府连续化解不信任动议 2027预算案终获放行",
+          "url": "https://flash.jin10.com/detail/20261219042756929800",
+          "source": "金十数据",
           "ranks": [
-            17
+            18
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时16分"
+          "time_info": "05时22分"
         },
         {
-          "title": "副部级张灼华被开除公职：搞权色交易",
-          "url": "https://www.toutiao.com/trending/7720598491197607433/",
+          "title": "为何越来越多老师不愿当班主任",
+          "url": "https://www.toutiao.com/trending/7719756278876962826/",
           "source": "今日头条",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
+        },
+        {
+          "title": "法国政府挺过所有不信任投票，2027年预算案获得通过。",
+          "url": "https://flash.jin10.com/detail/20261219042024483800",
+          "source": "金十数据",
           "ranks": [
             21
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时16分"
+          "time_info": "05时22分"
+        },
+        {
+          "title": "内塔尼亚胡呼吁推翻新政府引发暴乱",
+          "url": "https://www.toutiao.com/trending/7720414734272446483/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
+        },
+        {
+          "title": "官方发布牛羊肉掺假检验方法",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AE%98%E6%96%B9%E5%8F%91%E5%B8%83%E7%89%9B%E7%BE%8A%E8%82%89%E6%8E%BA%E5%81%87%E6%A3%80%E9%AA%8C%E6%96%B9%E6%B3%95",
+          "source": "bilibili 热搜",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时22分"
         }
       ]
     },
@@ -87,8 +200,8 @@
             10
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时16分"
+          "appearance_count": 2,
+          "time_info": "[01时16分 ~ 05时22分]"
         }
       ]
     }
