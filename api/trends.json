@@ -1,547 +1,94 @@
 {
-  "generated_at": "2026-12-18T19:59:10.606744+08:00",
-  "total_titles_processed": 1001,
+  "generated_at": "2026-12-19T01:16:53.320659+08:00",
+  "total_titles_processed": 300,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "书记 部长 秘书 市长 县长 区长 镇长 乡长 局长 处长 科长 主任 村支书 村长 校长 院长 检察长 公职 领导 干部 官员 党员 政府 机关 部门 基层 党委 党组 委员会 市委 县委 区委 管委 村委 官方 人大 政协 政务 党政 执法 调查 监督 大厅 党务 政绩 公务 公车 公款 减负 红头文件 腐败 贪污 受贿 出轨 网爆 举报 调查 被查 通报 问责 形式主义 官僚主义 面子工程",
-      "match_count": 44,
+      "match_count": 6,
       "titles": [
         {
-          "title": "官方通报哈尔滨猪肉事件",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%23&t=31&band_rank=28&Refer=top",
-          "source": "微博",
-          "ranks": [
-            28,
-            4,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[01时00分 ~ 08时05分]"
-        },
-        {
-          "title": "TikTok回应欧盟委员会罚款19.1亿欧元",
-          "url": "https://news.ifeng.com/c/8yw7HQQY7lt",
-          "source": "凤凰网",
-          "ranks": [
-            4,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时01分 ~ 08时05分]"
-        },
-        {
-          "title": "官方对哈尔滨猪肉事件挂牌督办",
-          "url": "https://search.bilibili.com/all?keyword=%E5%AE%98%E6%96%B9%E5%AF%B9%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E",
-          "source": "bilibili 热搜",
-          "ranks": [
-            10,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[01时00分 ~ 08时05分]"
-        },
-        {
-          "title": "强基层补短板夯实全民健康根基",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%BA%E5%9F%BA%E5%B1%82%E8%A1%A5%E7%9F%AD%E6%9D%BF%E5%A4%AF%E5%AE%9E%E5%85%A8%E6%B0%91%E5%81%A5%E5%BA%B7%E6%A0%B9%E5%9F%BA%23&t=31&band_rank=3&Refer=top",
-          "source": "微博",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "辽宁新一届省委领导班子亮相 共12人",
-          "url": "https://www.toutiao.com/trending/7720579006659038758/",
-          "source": "今日头条",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "瓦哩师徒杯选人大会",
-          "url": "https://search.bilibili.com/all?keyword=%E7%93%A6%E5%93%A9%E5%B8%88%E5%BE%92%E6%9D%AF",
-          "source": "bilibili 热搜",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "英国首相伯纳姆：英国国家层面的政府机构相当臃肿。",
-          "url": "https://flash.jin10.com/detail/20261218005108367800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "英国政府：外交大臣米利班德将寻求通过外交途径解决伊朗冲突，并恢复霍尔木兹海峡的安全航行。",
-          "url": "https://flash.jin10.com/detail/20261218080148181800",
-          "source": "金十数据",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时05分"
-        },
-        {
-          "title": "英国央行货币政策委员会（MPC）成员Mann：央行收紧货币政策，可能会带来“企业涨价、修复利润”的风险。",
-          "url": "https://wallstreetcn.com/livenews/3217104",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时58分"
-        },
-        {
-          "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办，有哪些疑点值得关注？调查可能有哪些难点？",
-          "url": "https://www.zhihu.com/question/2116992876605468845",
-          "source": "知乎",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时05分"
-        },
-        {
-          "title": "英国政府：外交大臣米利班德将于周五访问柏林，与E4国家外长以及沙特阿拉伯、巴基斯坦、埃及和土耳其的部长举行会谈。",
-          "url": "https://flash.jin10.com/detail/20261218080127674800",
-          "source": "金十数据",
+          "title": "马上评｜女大学生泼咖啡，这份高校通报为何难以服众",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34731962",
+          "source": "澎湃新闻",
           "ranks": [
             3
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时05分"
+          "time_info": "01时16分"
         },
         {
-          "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
-          "url": "https://www.cls.cn/detail/2565612",
+          "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
+          "url": "https://www.cls.cn/detail/2566458",
           "source": "财联社热门",
           "ranks": [
-            5
+            4
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时01分"
+          "time_info": "01时16分"
         },
         {
-          "title": "全抖音异人大集结",
-          "url": "https://www.douyin.com/hot/2812310",
+          "title": "日本政府正式确定新版安保三文件",
+          "url": "https://www.douyin.com/hot/2816440",
           "source": "抖音",
-          "ranks": [
-            18,
-            22,
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[01时00分 ~ 08时05分]"
-        },
-        {
-          "title": "“群众举报大货车超载后信息疑泄露”引关注，天津警方通报",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34724294",
-          "source": "澎湃新闻",
-          "ranks": [
-            18,
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[14时00分 ~ 19时59分]"
-        },
-        {
-          "title": "西安警方通报“网民向甘肃灾区捐款100万元实捐0.1元”：为博取关注，已行拘",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34724486",
-          "source": "澎湃新闻",
-          "ranks": [
-            19,
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[14时00分 ~ 19时59分]"
-        },
-        {
-          "title": "把劳动法塞进碎纸机的戛纳市长，冲进了法国大选前三",
-          "url": "https://news.ifeng.com/c/8yw4f7kZU3B",
-          "source": "凤凰网",
-          "ranks": [
-            7,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时01分 ~ 08时05分]"
-        },
-        {
-          "title": "TikTok回应欧盟委员会罚款19.1亿欧元",
-          "url": "https://www.baidu.com/s?wd=TikTok%E5%9B%9E%E5%BA%94%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E7%BD%9A%E6%AC%BE19.1%E4%BA%BF%E6%AC%A7%E5%85%83",
-          "source": "百度热搜",
-          "ranks": [
-            20,
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时00分 ~ 04时58分]"
-        },
-        {
-          "title": "高市献媚意总理日官员神情错愕",
-          "url": "https://www.toutiao.com/trending/7719703580625686057/",
-          "source": "今日头条",
-          "ranks": [
-            19,
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[04时58分 ~ 08时05分]"
-        },
-        {
-          "title": "男子踹死出轨妻子法院认定妻子有过错",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%B8%B9%E6%AD%BB%E5%87%BA%E8%BD%A8%E5%A6%BB%E5%AD%90%E6%B3%95%E9%99%A2%E8%AE%A4%E5%AE%9A%E5%A6%BB%E5%AD%90%E6%9C%89%E8%BF%87%E9%94%99%23&t=31&band_rank=11&Refer=top",
-          "source": "微博",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[14时00分 ~ 14时01分]"
-        },
-        {
-          "title": "当班主任后理解皇帝为啥用奸臣了",
-          "url": "https://s.weibo.com/weibo?q=%E5%BD%93%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%90%8E%E7%90%86%E8%A7%A3%E7%9A%87%E5%B8%9D%E4%B8%BA%E5%95%A5%E7%94%A8%E5%A5%B8%E8%87%A3%E4%BA%86&t=31&band_rank=14&Refer=top",
-          "source": "微博",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "张灼华被开除公职",
-          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E7%81%BC%E5%8D%8E%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%AC%E8%81%8C",
-          "source": "百度热搜",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "许昆林当选辽宁省委书记",
-          "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E6%98%86%E6%9E%97%E5%BD%93%E9%80%89%E8%BE%BD%E5%AE%81%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0",
-          "source": "百度热搜",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "博主举报货车遮牌闯红灯反被交警质问",
-          "url": "https://www.baidu.com/s?wd=%E5%8D%9A%E4%B8%BB%E4%B8%BE%E6%8A%A5%E8%B4%A7%E8%BD%A6%E9%81%AE%E7%89%8C%E9%97%AF%E7%BA%A2%E7%81%AF%E5%8F%8D%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE",
-          "source": "百度热搜",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时04分 ~ 08时05分]"
-        },
-        {
-          "title": "班主任允许学生打半小时雪仗",
-          "url": "https://www.toutiao.com/trending/7720113506838364681/",
-          "source": "今日头条",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时04分 ~ 08时05分]"
-        },
-        {
-          "title": "内塔尼亚胡呼吁推翻新政府引发暴乱",
-          "url": "https://www.toutiao.com/trending/7720414734272446483/",
-          "source": "今日头条",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "官方通报ChinaGT上海站事故",
-          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5ChinaGT%E4%B8%8A%E6%B5%B7%E7%AB%99%E4%BA%8B%E6%95%85%23&t=31&band_rank=28&Refer=top",
-          "source": "微博",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "中国政府中东问题特使翟隽会见埃及驻华大使哈姆扎",
-          "url": "https://flash.jin10.com/detail/20261218135205900800",
-          "source": "金十数据",
           "ranks": [
             6
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时01分"
+          "time_info": "01时16分"
         },
         {
-          "title": "沙特领导的联军：拦截并摧毁了也门胡塞武装向利雅得省发射的两架无人机。",
-          "url": "https://flash.jin10.com/detail/20261218003832623800",
+          "title": "据半岛电视台：伊拉克政府武装部队发言人表示，伊拉克正接近解决武装派别问题，目前正在进行谈判，以确保所有相关派别遵守协议。",
+          "url": "https://flash.jin10.com/detail/20261219002009654800",
           "source": "金十数据",
           "ranks": [
-            7
+            15
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "01时01分"
+          "time_info": "01时16分"
         },
         {
-          "title": "英国政府拟建议11岁以下儿童不用智能手机",
-          "url": "https://wallstreetcn.com/livenews/3217159",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时05分"
-        },
-        {
-          "title": "美商务部长将就芯片出口管制接受国会质询",
-          "url": "https://original.ifeng.com/c/8yw1zPxI14F",
-          "source": "凤凰网",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "日本经济财政大臣城内实：希望日本央行继续与政府密切合作与沟通，努力稳定、可持续地实现2%通胀目标。",
-          "url": "https://flash.jin10.com/detail/20261218075723153800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时05分"
-        },
-        {
-          "title": "欧洲央行管委Zigman：能源价格必须下跌更快才能避免2027年加息。",
-          "url": "https://wallstreetcn.com/livenews/3217602",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "俄罗斯任命的官员称，乌克兰袭击卢甘斯克俄控区，造成3人死亡、8人受伤。",
-          "url": "https://flash.jin10.com/detail/20261218133838699800",
-          "source": "金十数据",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
-          "title": "欧洲央行管委Makhlouf：能源价格稳定可能削弱收紧政策的理由。 若通胀预期上升，将支持加息。",
-          "url": "https://wallstreetcn.com/livenews/3217594",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "欧洲央行管委齐格曼：能源价格必须更快回落，以避免2027年加息。",
-          "url": "https://flash.jin10.com/detail/20261218192934313800",
-          "source": "金十数据",
+          "title": "西南交大通报学生向店员泼咖啡：对其严肃批评，学生道歉并获谅解",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34730540",
+          "source": "澎湃新闻",
           "ranks": [
             17
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "调查显示超九成欧洲受访者支持放缓AI发展",
-          "url": "https://flash.jin10.com/detail/20261218132409088800",
-          "source": "金十数据",
-          "ranks": [
-            18
-          ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时01分"
+          "time_info": "01时16分"
         },
         {
-          "title": "中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍。（央视）",
-          "url": "https://wallstreetcn.com/livenews/3217587",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "智利任命议员吉列尔莫·拉米雷斯为能源部长。",
-          "url": "https://flash.jin10.com/detail/20261218192757668800",
-          "source": "金十数据",
-          "ranks": [
-            20
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "湖南省政协原副主席张灼华严重职务违法被开除公职。（央视）",
-          "url": "https://wallstreetcn.com/livenews/3217586",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "报道：通胀顽固，欧洲央行官员考虑进一步收紧政策",
-          "url": "https://wallstreetcn.com/livenews/3217013",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "英国金融时报：英国政府向西班牙国有造船企业纳凡蒂亚（Navantia）支付了2亿英镑的“额外激励”，旨在挽救贝尔法斯特造船商哈兰德与沃尔夫（H&W）。H&W曾是英国皇家海军三艘舰船建造合同的合作伙伴，并于2024年9月进入破产管理程序。",
-          "url": "https://flash.jin10.com/detail/20261218131254106800",
-          "source": "金十数据",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
-          "title": "智利经济部长丹尼尔·马斯卸任，新任林孔为经济部长。",
-          "url": "https://flash.jin10.com/detail/20261218192427618800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "智利能源部长林孔卸任。",
-          "url": "https://flash.jin10.com/detail/20261218192402957800",
-          "source": "金十数据",
-          "ranks": [
-            27
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时59分"
-        },
-        {
-          "title": "以军调查称炮弹初速设置过高致联合国部队设施遭炮击",
-          "url": "https://wallstreetcn.com/livenews/3217076",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时58分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "山东 济宁",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "山东13岁少年被控杀害5岁男孩案将一审宣判",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34713463",
-          "source": "澎湃新闻",
-          "ranks": [
-            8,
-            9,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 7,
-          "time_info": "[01时00分 ~ 14时01分]"
-        },
-        {
-          "title": "退役士兵可免试读本科，山东、广东、四川、福建等发布通知",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34729414",
-          "source": "澎湃新闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
-        },
-        {
-          "title": "曾黎学说山东话一口一个俺",
-          "url": "https://www.toutiao.com/trending/7719757483937940006/",
+          "title": "副部级张灼华被开除公职：搞权色交易",
+          "url": "https://www.toutiao.com/trending/7720598491197607433/",
           "source": "今日头条",
           "ranks": [
             21
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时58分 ~ 19时59分]"
+          "appearance_count": 1,
+          "time_info": "01时16分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "山东 济宁",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "退役士兵可免试读本科，山东、广东、四川、福建等发布通知",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34729414",
+          "source": "澎湃新闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时16分"
         }
       ]
     }
