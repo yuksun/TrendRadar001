@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T08:57:18.611033+08:00",
-  "total_titles_processed": 552,
+  "generated_at": "2026-12-19T13:50:58.783815+08:00",
+  "total_titles_processed": 765,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "书记 部长 秘书 市长 县长 区长 镇长 乡长 局长 处长 科长 主任 村支书 村长 校长 院长 检察长 公职 领导 干部 官员 党员 政府 机关 部门 基层 党委 党组 委员会 市委 县委 区委 管委 村委 官方 人大 政协 政务 党政 执法 调查 监督 大厅 党务 政绩 公务 公车 公款 减负 红头文件 腐败 贪污 受贿 出轨 网爆 举报 调查 被查 通报 问责 形式主义 官僚主义 面子工程",
-      "match_count": 20,
+      "match_count": 40,
       "titles": [
         {
           "title": "马上评｜女大学生泼咖啡，这份高校通报为何难以服众",
@@ -16,8 +16,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时16分 ~ 08时57分]"
+          "appearance_count": 4,
+          "time_info": "[01时16分 ~ 13时50分]"
         },
         {
           "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
@@ -26,11 +26,12 @@
           "ranks": [
             4,
             3,
-            5
+            5,
+            6
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时16分 ~ 08时57分]"
+          "appearance_count": 4,
+          "time_info": "[01时16分 ~ 13时50分]"
         },
         {
           "title": "日本政府正式确定新版安保三文件",
@@ -44,6 +45,116 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[01时16分 ~ 08时57分]"
+        },
+        {
+          "title": "哈尔滨市政府主要负责人被约谈",
+          "url": "https://www.toutiao.com/trending/7720270365410344986/",
+          "source": "今日头条",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "“尊界V800事件”调查结果发布",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83",
+          "source": "百度热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "尊界刹车踏板事件调查结果",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375133&amp;topic_name=%E5%B0%8A%E7%95%8C%E5%88%B9%E8%BD%A6%E8%B8%8F%E6%9D%BF%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C",
+          "source": "贴吧",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "三部门联合调查组发布「尊界 V800 事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2117545128818765993",
+          "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "四部门约谈哈尔滨市政府主要负责人",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA",
+          "source": "百度热搜",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "官方调查：尊界V800刹车设计有问题！",
+          "url": "https://wallstreetcn.com/articles/3788482",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "央视披露尊界V800调查细节",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%8A%AB%E9%9C%B2%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%86%E8%8A%82",
+          "source": "bilibili 热搜",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "吉林：发生重大事故县党政一把手停职",
+          "url": "https://www.toutiao.com/trending/7720598236725346842/",
+          "source": "今日头条",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+          "url": "https://www.cls.cn/detail/2566715",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "“尊界V800事件”调查结果发布",
+          "url": "https://www.douyin.com/hot/2817861",
+          "source": "抖音",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
         },
         {
           "title": "据沙特官方媒体：能源部消息人士称，事件造成有限的服务中断，目前服务已恢复。",
@@ -62,11 +173,12 @@
           "source": "澎湃新闻",
           "ranks": [
             17,
-            11
+            11,
+            8
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时16分 ~ 08时57分]"
+          "appearance_count": 4,
+          "time_info": "[01时16分 ~ 13时50分]"
         },
         {
           "title": "“请节哀！”纽约市长用中文慰问梁杰财家人",
@@ -76,8 +188,44 @@
             9
           ],
           "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时22分 ~ 13时50分]"
+        },
+        {
+          "title": "为何越来越多老师不愿当班主任",
+          "url": "https://www.toutiao.com/trending/7719756278876962826/",
+          "source": "今日头条",
+          "ranks": [
+            19,
+            30,
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时22分 ~ 13时50分]"
+        },
+        {
+          "title": "现场｜规模空前的八大山人大展：筹备七年，全球精品九成都来了",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34732381",
+          "source": "澎湃新闻",
+          "ranks": [
+            14,
+            13
+          ],
+          "is_new": false,
           "appearance_count": 2,
-          "time_info": "[05时22分 ~ 08时57分]"
+          "time_info": "[08时57分 ~ 13时50分]"
+        },
+        {
+          "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34734069",
+          "source": "澎湃新闻",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时57分 ~ 13时50分]"
         },
         {
           "title": "副部级张灼华被开除公职：搞权色交易",
@@ -92,16 +240,15 @@
           "time_info": "[01时16分 ~ 05时22分]"
         },
         {
-          "title": "为何越来越多老师不愿当班主任",
-          "url": "https://www.toutiao.com/trending/7719756278876962826/",
-          "source": "今日头条",
+          "title": "吉林：发生重大事故县委书记县长停职",
+          "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C",
+          "source": "百度热搜",
           "ranks": [
-            19,
-            30
+            6
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时22分 ~ 08时57分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
         },
         {
           "title": "据沙特官方媒体：能源部消息人士称，火灾是也门胡塞武装发动袭击所致，火势已得到控制。",
@@ -115,6 +262,17 @@
           "time_info": "05时22分"
         },
         {
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34739595",
+          "source": "澎湃新闻",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
           "title": "据沙特官方媒体：能源部消息人士称，吉赞一处配电站发生火灾，未报告人员伤亡。",
           "url": "https://flash.jin10.com/detail/20261219043241664800",
           "source": "金十数据",
@@ -126,6 +284,39 @@
           "time_info": "05时22分"
         },
         {
+          "title": "博主举报货车违规反被交警质问",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375138&amp;topic_name=%E5%8D%9A%E4%B8%BB%E4%B8%BE%E6%8A%A5%E8%B4%A7%E8%BD%A6%E8%BF%9D%E8%A7%84%E5%8F%8D%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE",
+          "source": "贴吧",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "尊界V800调查结果公布",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23&t=31&band_rank=8&Refer=top",
+          "source": "微博",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "女大学生泼咖啡 高校通报为何难服众",
+          "url": "https://www.toutiao.com/trending/7720602363777519158/",
+          "source": "今日头条",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
           "title": "张灼华被开除公职",
           "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E7%81%BC%E5%8D%8E%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%AC%E8%81%8C",
           "source": "百度热搜",
@@ -135,17 +326,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时22分"
-        },
-        {
-          "title": "现场｜规模空前的八大山人大展：筹备七年，全球精品九成都来了",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34732381",
-          "source": "澎湃新闻",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时57分"
         },
         {
           "title": "据半岛电视台：伊拉克政府武装部队发言人表示，伊拉克正接近解决武装派别问题，目前正在进行谈判，以确保所有相关派别遵守协议。",
@@ -165,18 +345,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时57分"
-        },
-        {
-          "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34734069",
-          "source": "澎湃新闻",
-          "ranks": [
-            16
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时57分"
         },
@@ -190,6 +359,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时22分"
+        },
+        {
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "url": "https://wallstreetcn.com/livenews/3217920",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "url": "https://flash.jin10.com/detail/20261219113614306800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
         },
         {
           "title": "法国政府挺过所有不信任投票，2027年预算案获得通过。",
@@ -214,6 +405,17 @@
           "time_info": "05时22分"
         },
         {
+          "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
+          "url": "https://flash.jin10.com/detail/20261219112708086800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
           "title": "官方发布牛羊肉掺假检验方法",
           "url": "https://search.bilibili.com/all?keyword=%E5%AE%98%E6%96%B9%E5%8F%91%E5%B8%83%E7%89%9B%E7%BE%8A%E8%82%89%E6%8E%BA%E5%81%87%E6%A3%80%E9%AA%8C%E6%96%B9%E6%B3%95",
           "source": "bilibili 热搜",
@@ -225,13 +427,35 @@
           "time_info": "05时22分"
         },
         {
+          "title": "吉林省委就邱江被查表态",
+          "url": "https://www.toutiao.com/trending/7720564395454005786/",
+          "source": "今日头条",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
+          "title": "四部门约谈哈尔滨政府主要负责人",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA%23&t=31&band_rank=24&Refer=top",
+          "source": "微博",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时50分"
+        },
+        {
           "title": "巴拿马驻联合国大使表示，年底前未能就新任联合国秘书长人选达成协议，将决定任命一名临时秘书长。",
           "url": "https://flash.jin10.com/detail/20261219054500099800",
           "source": "金十数据",
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时57分"
         }
@@ -247,11 +471,12 @@
           "source": "澎湃新闻",
           "ranks": [
             10,
-            7
+            7,
+            3
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时16分 ~ 08时57分]"
+          "appearance_count": 4,
+          "time_info": "[01时16分 ~ 13时50分]"
         }
       ]
     }
