@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T00:09:14.059538+08:00",
-  "total_titles_processed": 311,
+  "generated_at": "2026-12-20T04:01:08.988379+08:00",
+  "total_titles_processed": 391,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "书记 部长 秘书 市长 县长 区长 镇长 乡长 局长 处长 科长 主任 村支书 村长 校长 院长 检察长 公职 领导 干部 官员 党员 政府 机关 部门 基层 党委 党组 委员会 市委 县委 区委 管委 村委 官方 人大 政协 政务 党政 执法 调查 监督 大厅 党务 政绩 公务 公车 公款 减负 红头文件 腐败 贪污 受贿 出轨 网爆 举报 调查 被查 通报 问责 形式主义 官僚主义 面子工程",
-      "match_count": 13,
+      "match_count": 21,
       "titles": [
         {
           "title": "同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
@@ -15,8 +15,8 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时08分 ~ 00时09分]"
+          "appearance_count": 4,
+          "time_info": "[00时08分 ~ 04时01分]"
         },
         {
           "title": "官方调查：尊界V800刹车设计有问题！",
@@ -25,9 +25,9 @@
           "ranks": [
             2
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "00时09分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时09分 ~ 04时01分]"
         },
         {
           "title": "三部门联合调查组发布“尊界V800事件”调查结果",
@@ -36,53 +36,101 @@
           "ranks": [
             2
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "00时09分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时09分 ~ 04时01分]"
         },
         {
           "title": "工信部等九部门联合发文！产业放量前夜，人形机器人还有几道坎",
           "url": "https://www.cls.cn/detail/2566458",
           "source": "财联社热门",
           "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "00时09分"
-        },
-        {
-          "title": "博主举报货车违规反被交警质问",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375138&amp;topic_name=%E5%8D%9A%E4%B8%BB%E4%B8%BE%E6%8A%A5%E8%B4%A7%E8%BD%A6%E8%BF%9D%E8%A7%84%E5%8F%8D%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE",
-          "source": "贴吧",
-          "ranks": [
-            7
+            3,
+            4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[00时08分 ~ 00时09分]"
+          "time_info": "[00时09分 ~ 04时01分]"
         },
         {
           "title": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
           "url": "https://m.thepaper.cn/newsDetail_forward_34742772",
           "source": "澎湃新闻",
           "ranks": [
-            9
+            9,
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时08分 ~ 00时09分]"
+          "appearance_count": 4,
+          "time_info": "[00时08分 ~ 04时01分]"
+        },
+        {
+          "title": "据半岛电视台：以色列前总理内塔尼亚胡表示，我们将继续抗议，直到推翻这个“欺骗性的政府”，在恐怖主义支持者面前，我们的生存正面临威胁。（此前，以色列各地再次爆发抗议活动，有民众涌上特拉维夫街头，抗议埃森科特领导的政府）",
+          "url": "https://flash.jin10.com/detail/20261220032755695800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        },
+        {
+          "title": "博主举报货车违规反被交警质问",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375138&amp;topic_name=%E5%8D%9A%E4%B8%BB%E4%B8%BE%E6%8A%A5%E8%B4%A7%E8%BD%A6%E8%BF%9D%E8%A7%84%E5%8F%8D%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE",
+          "source": "贴吧",
+          "ranks": [
+            7,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时08分 ~ 04时01分]"
         },
         {
           "title": "吉林：发生重大事故县党政一把手停职",
           "url": "https://www.toutiao.com/trending/7720598236725346842/",
           "source": "今日头条",
           "ranks": [
-            10
+            10,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时08分 ~ 04时01分]"
+        },
+        {
+          "title": "剑桥大学校长被暂停履行部分职责",
+          "url": "https://www.baidu.com/s?wd=%E5%89%91%E6%A1%A5%E5%A4%A7%E5%AD%A6%E6%A0%A1%E9%95%BF%E8%A2%AB%E6%9A%82%E5%81%9C%E5%B1%A5%E8%A1%8C%E9%83%A8%E5%88%86%E8%81%8C%E8%B4%A3",
+          "source": "百度热搜",
+          "ranks": [
+            17
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[00时08分 ~ 00时09分]"
+          "time_info": "[04时00分 ~ 04时01分]"
+        },
+        {
+          "title": "西安赛格商场一男子坠亡，警方通报",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34743037",
+          "source": "澎湃新闻",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[04时00分 ~ 04时01分]"
+        },
+        {
+          "title": "报道：黄仁勋曾就AI芯片出口管制施压拜登政府",
+          "url": "https://wallstreetcn.com/livenews/3217995",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时09分 ~ 04时01分]"
         },
         {
           "title": "梁杰财告别仪式在纽约举行：州长市长到场，警方疏导人流",
@@ -107,26 +155,70 @@
           "time_info": "[00时08分 ~ 00时09分]"
         },
         {
+          "title": "法国总理勒科尔尼：谢今天全天坚守岗位、执行任务的警察和宪兵，他们一直在努力保护我们的民众。<br/>我们向执法部门下达的指令十分明确，防止暴力行为发生，逮捕肇事者，并将其移送司法机关处理。商家必须能够正常营业，顾客也必须能够安心购物，尤其是在圣诞节前的最后几天，任何人都不应该因为安全问题而感到担忧。",
+          "url": "https://flash.jin10.com/detail/20261220025527898800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        },
+        {
           "title": "伊朗频频声称船只触雷，外媒调查却指向不同答案",
           "url": "https://flash.jin10.com/detail/20261219224253583800",
           "source": "金十数据",
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "00时09分"
         },
         {
-          "title": "报道：黄仁勋曾就AI芯片出口管制施压拜登政府",
-          "url": "https://wallstreetcn.com/livenews/3217995",
-          "source": "华尔街见闻-快讯",
+          "title": "Anthropic(ANT.O)：部分用户无法在Claude iOS应用中使用Apple登录。我们正在调查Claude iOS应用中使用Apple登录的问题。",
+          "url": "https://flash.jin10.com/detail/20261220020000507800",
+          "source": "金十数据",
           "ranks": [
             18
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时09分"
+          "time_info": "04时01分"
+        },
+        {
+          "title": "以官员：以色列总理启动政策评估，准备向白宫提交关键议题初步方案",
+          "url": "https://flash.jin10.com/detail/20261220015942387800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        },
+        {
+          "title": "英美资源集团表示，在接到有关部门命令后，已暂停智利洛斯布隆塞斯铜矿的运营。",
+          "url": "https://flash.jin10.com/detail/20261220013202950800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        },
+        {
+          "title": "巴基斯坦外交部：外交部长在与伊朗外长阿拉格齐通话时强调，外交是实现持久和平的唯一途径。",
+          "url": "https://flash.jin10.com/detail/20261220010957937800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
         },
         {
           "title": "叙利亚外交部长：我们希望以色列停止一切针对叙利亚的扩张阴谋和敌对政策，让人民有机会重新过上和平生活。",
@@ -135,7 +227,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "00时09分"
         },
@@ -146,7 +238,7 @@
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "00时09分"
         }
